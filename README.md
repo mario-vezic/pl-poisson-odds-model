@@ -1,6 +1,6 @@
 # ⚽ Premier League Quantitative Pricing & Calibration Tracker
 
-**[🚀 View Live Interactive Odds & Benchmark App](https://streamlit.app)**
+**[🚀 View Live Interactive Odds & Benchmark App](https://pl-poiss0n-odds-model.streamlit.app/)**
 
 An end-to-end sportsbook pricing pipeline and live weekly dashboard that generates pre-match 1X2 probabilities, fair odds, and dynamic vig-adjusted prices for the English Premier League, benchmarked out-of-sample against sharp market closing lines (Bet365).
 
@@ -46,8 +46,8 @@ All completed matchweeks are evaluated chronologically against vig-removed Bet36
 ├── data/
 │   └── predictions_master.csv  # Weekly updated pricing sheet & evaluated match archive
 └── README.md                   # Project documentation
+```
 
-
-⚠️ Disclaimer
+# ⚠️ Disclaimer
 
 This is a non-commercial data science portfolio project created strictly for statistical modeling and educational demonstration. No wagering services, financial advice, or betting recommendations are provided.
